@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Signal</title>
+  <meta name="description" content="Pitch a story to Signal, or book the studio room." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/signal/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Pitches, bookings,<br />and good arguments</h1>
+        <p class="lede">We take a small number of new ideas each year. Tell us the story in a page — if it is right, we will call you.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Studio</dt>
+                <dd>Åsögatan 147<br />116 32 Stockholm<br />Sweden</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hej@signal-studio.se">hej@signal-studio.se</a></dd>
+              </div>
+              <div class="row">
+                <dt>Pitches</dt>
+                <dd><a href="mailto:pitch@signal-studio.se">pitch@signal-studio.se</a><br />Read twice a year</dd>
+              </div>
+              <div class="row">
+                <dt>Studio bookings</dt>
+                <dd>The room can be booked by outside producers<br />on weekends, from SEK 800/day</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Topic</label>
+              <select id="cf-type">
+                <option value="pitch">Story pitch</option>
+                <option value="booking">Studio booking</option>
+                <option value="press">Press</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">The story, in a page</label>
+              <textarea id="cf-message" placeholder="Who is in it, where it happens, and why it needs to be a podcast." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send</button>
+            <p class="form-note">We read every pitch and reply within two weeks.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

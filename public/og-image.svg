@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#14161A"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1D2026" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <circle cx="180" cy="315" r="105" fill="none" stroke="#E8E6E1" stroke-width="3"/>
+  <circle cx="180" cy="315" r="45" fill="#2E6FD8"/>
+  <line x1="180" y1="150" x2="180" y2="245" stroke="#E8E6E1" stroke-width="3"/>
+  <line x1="180" y1="385" x2="180" y2="480" stroke="#E8E6E1" stroke-width="3"/>
+
+  <text x="340" y="295" font-family="Georgia, serif" font-size="100" fill="#E8E6E1">Signal</text>
+  <text x="344" y="360" font-family="'Courier New', monospace" font-size="20" fill="#2E6FD8" letter-spacing="8">PODCAST STUDIO — STOCKHOLM</text>
+
+  <text x="340" y="460" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#A8ABB0">Eight shows, one room, real stories.</text>
+  <text x="340" y="505" font-family="'Courier New', monospace" font-size="14" fill="#5E626A" letter-spacing="3">SINCE 2016 · ONE TAKE · NO EDITS · ÅSÖGATAN 147</text>
+</svg>
