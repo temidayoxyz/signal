@@ -9,8 +9,8 @@ Signal is a fictional podcast studio in Södermalm, Stockholm — eight shows, o
 ## Design Direction
 
 - **Visual style**: Editorial audio — deep ink, signal blue, serif display
-- **Typography**: IBM Plex Serif (editorial serif) + Space Grotesk (display/body)
-- **Palette**: Ink `#14161A`, Paper `#E8E6E1`, Blue `#2E6FD8`
+- **Typography**: IBM Plex Serif (editorial serif) + Chivo (display/body)
+- **Palette**: Ink `#14161A`, Paper `#E8E6E1`, Blue `#2862BE`
 - **Imagery**: Photography-led — microphones, studios, recording (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover lifts
 - **Architecture**: Multi-page — home (8 sections), shows, studio, contact

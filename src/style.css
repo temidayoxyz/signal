@@ -5,7 +5,7 @@
   --paper: #E8E6E1;
   --surface: #F2F1ED;
   --ice: #EFF2F7;
-  --blue: #2E6FD8;
+  --blue: #2862BE;
   --blue-hover: #265CB8;
   --blue-deep: #1E4A94;
   --soft: #4A4E55;
@@ -69,14 +69,6 @@ ul { list-style: none; }
   margin: 0 auto;
   padding-left: var(--pad);
   padding-right: var(--pad);
-}
-
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  color: var(--blue);
-  margin-bottom: 1rem;
 }
 
 .lede {
@@ -364,13 +356,13 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: var(--blue);
+  color: #7FA3E8;
   border-bottom: 2px solid var(--blue);
   padding-bottom: 2px;
   white-space: nowrap;
 }
 
-.text-link:hover { color: var(--blue-hover); border-color: var(--blue-hover); }
+.text-link:hover { color: var(--paper); border-color: var(--paper); }
 
 /* ── Shows ── */
 
@@ -428,7 +420,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
-  color: var(--blue);
+  color: #7FA3E8;
   margin-bottom: 0.35rem;
 }
 
@@ -476,7 +468,7 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.16em;
-  color: rgba(232, 230, 225, 0.85);
+  color: var(--paper);
 }
 
 /* ── Studio ── */
@@ -489,8 +481,6 @@ ul { list-style: none; }
 }
 
 @media (max-width: 860px) { .studio-grid { grid-template-columns: 1fr; } }
-
-.section-dark .kicker { color: var(--blue); }
 
 .studio-copy h2 {
   font-family: var(--serif);
@@ -598,8 +588,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #7FA3E8; }
-
 .band-copy h2 {
   font-family: var(--serif);
   font-weight: 300;
@@ -623,8 +611,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-ice .kicker { color: var(--blue); }
-
 .quote-strip blockquote {
   font-family: var(--serif);
   font-style: italic;
@@ -639,7 +625,7 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.16em;
-  color: #6E727A;
+  color: #686C73;
 }
 
 /* ── CTA ── */
@@ -649,8 +635,6 @@ ul { list-style: none; }
   margin: 0 auto;
   text-align: center;
 }
-
-.section-dark .kicker { color: var(--blue); }
 
 .cta-panel h2 {
   font-family: var(--serif);
@@ -742,7 +726,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #5E626A;
+  color: #7B7E85;
 }
 
 .gh-link {
@@ -815,7 +799,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
-  color: var(--blue);
+  color: #7FA3E8;
   margin-bottom: 0.3rem;
 }
 
