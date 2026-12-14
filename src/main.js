@@ -94,7 +94,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Signal Studio AB · Stockholm</span>
+      <span class="footer-copy">© 2026 Signal Studio AB, Stockholm</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/signal" target="_blank" rel="noopener noreferrer" aria-label="Signal on GitHub">
         ${GH_ICON} temidayoxyz/signal
       </a>
