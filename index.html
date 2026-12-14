@@ -16,23 +16,43 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Chivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/img/hero-mic.jpg" alt="A detailed macro shot of a microphone in a studio setting" width="1800" height="1200" />
-      </div>
-      <div class="hero-copy container">
-        
-        <h1>Stories, <em>on record</em></h1>
-        <p class="lede">Podcast studio, Södermalm, Stockholm, Est. 2016. Signal is a podcast studio and independent publisher. Eight shows, one recording room, and a promise: the voices on our shows are the voices of the people in them.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="./shows.html">The shows</a>
-          <a class="btn btn-ghost" href="#studio">The studio</a>
+    <section class="hero hero--studio">
+      <div class="container studio-hero-top">
+        <div class="hero-copy studio-copy">
+          <h1>Stories, <em>on record</em></h1>
+          <p class="lede">Podcast studio, Södermalm, Stockholm, Est. 2016. Signal is a podcast studio and independent publisher. Eight shows, one recording room, and a promise: the voices on our shows are the voices of the people in them.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="./shows.html">The shows</a>
+            <a class="btn btn-ghost" href="#studio">The studio</a>
+          </div>
         </div>
+        <aside class="episode-list" aria-label="Latest episodes">
+          <h2 class="episode-list-title">Latest episodes</h2>
+          <a class="episode-row" href="./shows.html">
+            <span class="episode-row-top"><span class="episode-name">Långsamt</span><span class="episode-meta">Thu, 32 episodes</span></span>
+            <span class="episode-desc">Conversation, weekly — one guest, one hour, no agenda.</span>
+            <span class="episode-meta-sub">Season 7</span>
+          </a>
+          <a class="episode-row" href="./shows.html">
+            <span class="episode-row-top"><span class="episode-name">Arkivet</span><span class="episode-meta">1st of month, 48 episodes</span></span>
+            <span class="episode-desc">Documentary, monthly — one object, one story, one archive.</span>
+            <span class="episode-meta-sub">History through things</span>
+          </a>
+          <a class="episode-row" href="./shows.html">
+            <span class="episode-row-top"><span class="episode-name">Företaget</span><span class="episode-meta">Every other Wed, 64 episodes</span></span>
+            <span class="episode-desc">Interview, fortnightly — the people behind small Swedish companies.</span>
+            <span class="episode-meta-sub">Told from inside</span>
+          </a>
+          <a class="episode-all" href="./shows.html">All shows →</a>
+        </aside>
+      </div>
+      <div class="studio-band">
+        <img src="/img/hero-mic.jpg" alt="A detailed macro shot of a microphone in a studio setting" width="1800" height="1200" />
       </div>
     </section>
 
